@@ -1,0 +1,21 @@
+{
+  "account": "usweek",
+  "key": "2026-W49",
+  "published_at": "2026-11-29T07:54:07",
+  "media_id": "18103000151668762",
+  "permalink": "https://www.instagram.com/p/DgUVusslqiN/",
+  "cards": [
+    "01_schedule.png",
+    "02_news.png",
+    "03_news.png",
+    "04_news.png"
+  ],
+  "sources": [
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=95838",
+    "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750281.html",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4447065"
+  ],
+  "api_usage": {
+    "x-app-usage": "{\"call_volume\":0,\"cpu_time\":0}"
+  }
+}
