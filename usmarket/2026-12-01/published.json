@@ -1,0 +1,25 @@
+{
+  "account": "usmarket",
+  "key": "2026-12-01",
+  "published_at": "2026-12-01T21:15:11",
+  "media_id": "18126896326923317",
+  "permalink": "https://www.instagram.com/p/Dga6_fcGXLE/",
+  "cards": [
+    "01_market.png",
+    "02_news.png",
+    "03_news.png",
+    "04_news.png",
+    "05_news.png",
+    "06_story.png"
+  ],
+  "sources": [
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4447525",
+    "https://www.jemin.com/news/articleView.html?idxno=849186",
+    "https://www.mediapen.com/news/view/1141628",
+    "https://www.newspim.com/news/view/20261201001394",
+    "https://www.mediapen.com/news/view/1141630"
+  ],
+  "api_usage": {
+    "x-app-usage": "{\"call_volume\":0,\"cpu_time\":0}"
+  }
+}
